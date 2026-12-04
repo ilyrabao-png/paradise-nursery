@@ -1,0 +1,164 @@
+[
+  {
+    "category": "Leafy favorites",
+    "subtitle": "A fresh perspective for every corner.",
+    "plants": [
+      {
+        "id": "snake-plant",
+        "name": "Snake Plant",
+        "image": "images/snake-plant.jpg",
+        "description": "Sculptural upright leaves, made for a quiet corner.",
+        "care": "Low to bright indirect light",
+        "priceCents": 1500
+      },
+      {
+        "id": "spider-plant",
+        "name": "Spider Plant",
+        "image": "images/spider-plant.jpg",
+        "description": "Arching green ribbons with playful little plantlets.",
+        "care": "Bright indirect light",
+        "priceCents": 1200
+      },
+      {
+        "id": "peace-lily",
+        "name": "Peace Lily",
+        "image": "images/peace-lily.jpg",
+        "description": "Glossy foliage and elegant white blooms.",
+        "care": "Medium indirect light",
+        "priceCents": 1800
+      },
+      {
+        "id": "boston-fern",
+        "name": "Boston Fern",
+        "image": "images/boston-fern.jpg",
+        "description": "Soft, feathery fronds with a lush, full silhouette.",
+        "care": "Indirect light \u00b7 humid spaces",
+        "priceCents": 2000
+      },
+      {
+        "id": "rubber-plant",
+        "name": "Rubber Plant",
+        "image": "images/rubber-plant.jpg",
+        "description": "Rich, glossy leaves that make a beautiful statement.",
+        "care": "Bright indirect light",
+        "priceCents": 1700
+      },
+      {
+        "id": "aloe-vera",
+        "name": "Aloe Vera",
+        "image": "images/aloe-vera.jpg",
+        "description": "A sun-loving succulent with bold, fleshy leaves.",
+        "care": "Bright light \u00b7 let soil dry",
+        "priceCents": 1400
+      }
+    ]
+  },
+  {
+    "category": "Fragrant favorites",
+    "subtitle": "Little moments of fragrance, close to home.",
+    "plants": [
+      {
+        "id": "lavender",
+        "name": "Lavender",
+        "image": "images/lavender.jpg",
+        "description": "Silver-green stems topped with fragrant purple flowers.",
+        "care": "Direct sun \u00b7 well-drained soil",
+        "priceCents": 2000
+      },
+      {
+        "id": "jasmine",
+        "name": "Jasmine",
+        "image": "images/jasmine.jpg",
+        "description": "Delicate star-shaped flowers and a sweet floral scent.",
+        "care": "Bright light \u00b7 some sun",
+        "priceCents": 1800
+      },
+      {
+        "id": "rosemary",
+        "name": "Rosemary",
+        "image": "images/rosemary.jpg",
+        "description": "Evergreen sprigs with a distinctive herbal fragrance.",
+        "care": "Sunny windowsill",
+        "priceCents": 1500
+      },
+      {
+        "id": "mint",
+        "name": "Mint",
+        "image": "images/mint.jpg",
+        "description": "Fresh, aromatic leaves for a cheerful kitchen garden.",
+        "care": "Bright light \u00b7 keep soil moist",
+        "priceCents": 1200
+      },
+      {
+        "id": "lemon-balm",
+        "name": "Lemon Balm",
+        "image": "images/lemon-balm.jpg",
+        "description": "Soft green leaves with a refreshing citrus scent.",
+        "care": "Bright light \u00b7 regular water",
+        "priceCents": 1400
+      },
+      {
+        "id": "hyacinth",
+        "name": "Hyacinth",
+        "image": "images/hyacinth.jpg",
+        "description": "Colorful clusters of beautifully fragrant spring blooms.",
+        "care": "Bright light \u00b7 seasonal blooms",
+        "priceCents": 2200
+      }
+    ]
+  },
+  {
+    "category": "Easy-care greens",
+    "subtitle": "Start small. Grow your green confidence.",
+    "plants": [
+      {
+        "id": "zz-plant",
+        "name": "ZZ Plant",
+        "image": "images/zz-plant.jpg",
+        "description": "Architectural stems and glossy leaves with easygoing charm.",
+        "care": "Low to medium indirect light",
+        "priceCents": 2500
+      },
+      {
+        "id": "pothos",
+        "name": "Pothos",
+        "image": "images/pothos.jpg",
+        "description": "Trailing heart-shaped leaves for shelves and hanging pots.",
+        "care": "Low to bright indirect light",
+        "priceCents": 1000
+      },
+      {
+        "id": "cast-iron-plant",
+        "name": "Cast Iron Plant",
+        "image": "images/cast-iron-plant.jpg",
+        "description": "Broad, deep-green leaves and a resilient nature.",
+        "care": "Low to medium indirect light",
+        "priceCents": 2000
+      },
+      {
+        "id": "succulents",
+        "name": "Succulents",
+        "image": "images/succulents.jpg",
+        "description": "A small collection of shapes, textures, and soft greens.",
+        "care": "Bright light \u00b7 water sparingly",
+        "priceCents": 1800
+      },
+      {
+        "id": "aglaonema",
+        "name": "Aglaonema",
+        "image": "images/aglaonema.jpg",
+        "description": "Patterned foliage that brings color to everyday spaces.",
+        "care": "Medium indirect light",
+        "priceCents": 2200
+      },
+      {
+        "id": "oregano",
+        "name": "Oregano",
+        "image": "images/oregano.jpg",
+        "description": "Compact, fragrant foliage for your sunniest indoor spot.",
+        "care": "Direct sun \u00b7 well-drained soil",
+        "priceCents": 1000
+      }
+    ]
+  }
+]
